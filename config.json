@@ -1,0 +1,14 @@
+﻿{
+  "profiles": {
+    "Default": {
+      "paths": [
+        "F:\\WorkPlace\\oc"
+      ],
+      "launch_tool": "opencode",
+      "window_title": "OpenOCS Launcher",
+      "require_admin": true
+    }
+  },
+  "active_profile": "Default",
+  "terminal": "wt"
+}
